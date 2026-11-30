@@ -2,13 +2,37 @@
     {
         "id": 1,
         "source": "www.wam.ae",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQek9naDBldjNjWFpNZnotWHEtZ2VUblRXMWZWUEZ3ZEpxVGo4YWZiVURnVlZudm9Jc09IamRPbzVKYUJBUjRlNUZJRENyaDRRTXU1WDF2U0lWSGpxaTkyUml0LUo3X2czT2dFTEhaRmExbVl4S0NIX0dJVjRXZGNDdFRja1VVTEJLWjROOXdpcGE?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLXdobWxIQWVBTFFHMm5JSmhuV0kzckFUc0NYUlRrZVl6SEd0ODRwcWFVLU1MbXhtdjU2N21nMk94SFIwaFdHSzNheVpDWlpyeEhnYXoxcVdvSklYbW51RDlMSEhOMVRlRVBPQXp1Ri1ORkRPRVRGem82am1GVk13alFTRFlvOUUxTFk5aXEwdHZadkZKMlBVSDZEWHJvSjA1WXJYRjRBWVNWdw?oc=5",
         "sourceIcon": "📰",
         "category": "noticias",
-        "title": "El Brent baja hasta los 96,19 dólares por barril - www.wam.ae",
+        "title": "Mansour bin Zayed: «El legado de los mártires de Emiratos perdura en la memoria colectiva de la nación» - www.wam.ae",
         "summary": "Últimas noticias desde Emiratos Árabes Unidos.",
-        "date": "2026-11-27",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQek9naDBldjNjWFpNZnotWHEtZ2VUblRXMWZWUEZ3ZEpxVGo4YWZiVURnVlZudm9Jc09IamRPbzVKYUJBUjRlNUZJRENyaDRRTXU1WDF2U0lWSGpxaTkyUml0LUo3X2czT2dFTEhaRmExbVl4S0NIX0dJVjRXZGNDdFRja1VVTEJLWjROOXdpcGE?oc=5",
+        "date": "2026-11-29",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLXdobWxIQWVBTFFHMm5JSmhuV0kzckFUc0NYUlRrZVl6SEd0ODRwcWFVLU1MbXhtdjU2N21nMk94SFIwaFdHSzNheVpDWlpyeEhnYXoxcVdvSklYbW51RDlMSEhOMVRlRVBPQXp1Ri1ORkRPRVRGem82am1GVk13alFTRFlvOUUxTFk5aXEwdHZadkZKMlBVSDZEWHJvSjA1WXJYRjRBWVNWdw?oc=5",
+        "priority": "normal"
+    },
+    {
+        "id": 2,
+        "source": "www.wam.ae",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNGoxb05naWV1aDFQaUhWVGFaV2JMVjlLanh6b0x0Nkw4MW5HVDlzcVNrMlZoclptZG1VSmtFc2tsRUFhRUNSVEN3TW5MdXZDS0JmYjlxd1k3alJuU001WW9wRnIxWXlaTkllai1iXzg3UDhQV1B2Qm90MzlfcVpfWkNZVEtfMEFObC1pT2wwME5nRnB2X0J0MDMzTGF1N3J5TGpocDV6eGxwUQ?oc=5",
+        "sourceIcon": "📰",
+        "category": "noticias",
+        "title": "El presidente de Emiratos: «El sacrificio de nuestros héroes caídos ha dejado un legado perdurable de honor y valentía» - www.wam.ae",
+        "summary": "Últimas noticias desde Emiratos Árabes Unidos.",
+        "date": "2026-11-29",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNGoxb05naWV1aDFQaUhWVGFaV2JMVjlLanh6b0x0Nkw4MW5HVDlzcVNrMlZoclptZG1VSmtFc2tsRUFhRUNSVEN3TW5MdXZDS0JmYjlxd1k3alJuU001WW9wRnIxWXlaTkllai1iXzg3UDhQV1B2Qm90MzlfcVpfWkNZVEtfMEFObC1pT2wwME5nRnB2X0J0MDMzTGF1N3J5TGpocDV6eGxwUQ?oc=5",
+        "priority": "normal"
+    },
+    {
+        "id": 3,
+        "source": "www.wam.ae",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN1BPalhCTGlMVVpuUFZrajM0aDdmaS1MbzVnNzBCVE8wcV8tRFFVVjU1ZDFIMG5qTXRtVDdCQWloRTJ4TVloenRoQ2xxUndzakJrLS1yYXQxa0xlREpHN1BKNC12OHlYSXJwSmdCd2ZYMzY5ck02TkZMN0JQblhLNmRJQ3VHcG8wNzgtVXhtRENrNjhFaUJXMWVyYXVDaEVzd0dRRGh3?oc=5",
+        "sourceIcon": "📰",
+        "category": "noticias",
+        "title": "Tahnoon bin Zayed: «Los sacrificios de los mártires inspiran a las generaciones e impulsan el progreso de Emiratos» - www.wam.ae",
+        "summary": "Últimas noticias desde Emiratos Árabes Unidos.",
+        "date": "2026-11-29",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN1BPalhCTGlMVVpuUFZrajM0aDdmaS1MbzVnNzBCVE8wcV8tRFFVVjU1ZDFIMG5qTXRtVDdCQWloRTJ4TVloenRoQ2xxUndzakJrLS1yYXQxa0xlREpHN1BKNC12OHlYSXJwSmdCd2ZYMzY5ck02TkZMN0JQblhLNmRJQ3VHcG8wNzgtVXhtRENrNjhFaUJXMWVyYXVDaEVzd0dRRGh3?oc=5",
         "priority": "normal"
     }
 ]
