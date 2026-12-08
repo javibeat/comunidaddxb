@@ -2,13 +2,25 @@
     {
         "id": 1,
         "source": "www.wam.ae",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHM4aVI2TGRzYUdxOHFjUUVZNHBlQTB6VExnUE9aQnJOMU9WSWxUc3RRRHVTc3llbXNSMktERVF6WDZ4blg1TnkzU05vdExHWW11LXVXWE1CY3ExSURCd2ZPeTBxSXAwRGN6Q3hKNWJjUXZHNUoyaFZuVGpqdVRZUnN2RG10bTdYTVdEOVduSlBRY1U?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXR6TFlpRHRDd0JaYjNqei1aQTkyeVVKZUFSLV9lWmpHZURyTFhFY3hlY3RURWtMeDNQUV9LdnpieHJWRDUxQXdHMXUzeTF1MXZqbU1yRDZJQmowMS1Hc1BMdHBVZWhRX256VXVlVTVqOG15NHpHSzFST3QwS2ROOXpQV1ZvTHp6WXZRei0tLVJQVEk?oc=5",
         "sourceIcon": "📰",
         "category": "noticias",
-        "title": "Emiratos desarrolla un sistema hídrico sostenible para hacer frente a la escasez, afirma el ministro de Energía - www.wam.ae",
+        "title": "Emiratos Árabes Unidos expresa su solidaridad con Marruecos y traslada sus condolencias por las víctimas de un accidente de autobús - www.wam.ae",
         "summary": "Últimas noticias desde Emiratos Árabes Unidos.",
-        "date": "2026-12-07",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHM4aVI2TGRzYUdxOHFjUUVZNHBlQTB6VExnUE9aQnJOMU9WSWxUc3RRRHVTc3llbXNSMktERVF6WDZ4blg1TnkzU05vdExHWW11LXVXWE1CY3ExSURCd2ZPeTBxSXAwRGN6Q3hKNWJjUXZHNUoyaFZuVGpqdVRZUnN2RG10bTdYTVdEOVduSlBRY1U?oc=5",
+        "date": "2026-12-08",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXR6TFlpRHRDd0JaYjNqei1aQTkyeVVKZUFSLV9lWmpHZURyTFhFY3hlY3RURWtMeDNQUV9LdnpieHJWRDUxQXdHMXUzeTF1MXZqbU1yRDZJQmowMS1Hc1BMdHBVZWhRX256VXVlVTVqOG15NHpHSzFST3QwS2ROOXpQV1ZvTHp6WXZRei0tLVJQVEk?oc=5",
+        "priority": "normal"
+    },
+    {
+        "id": 2,
+        "source": "www.wam.ae",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzE0dGJrLTBwZDE2TzItTTZVeVc2TWNlTERmMmJkdFZ2U0V5TS1qb3hvd1AzV2VaLUV0TDc5dHFlSnZqZEFZYUFjeFpQQ0xLZkIyT3RzM3NkN0I0YTVvdFZYeUlhNlE4TFB4aE4tWFBfM2pDcXNEVWMxTXhFZjY0TWlCTmVkWDlEREprY0NB?oc=5",
+        "sourceIcon": "📰",
+        "category": "noticias",
+        "title": "La Conferencia de las Naciones Unidas sobre el Agua de 2026 comienza en Abu Dabi - www.wam.ae",
+        "summary": "Últimas noticias desde Emiratos Árabes Unidos.",
+        "date": "2026-12-08",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzE0dGJrLTBwZDE2TzItTTZVeVc2TWNlTERmMmJkdFZ2U0V5TS1qb3hvd1AzV2VaLUV0TDc5dHFlSnZqZEFZYUFjeFpQQ0xLZkIyT3RzM3NkN0I0YTVvdFZYeUlhNlE4TFB4aE4tWFBfM2pDcXNEVWMxTXhFZjY0TWlCTmVkWDlEREprY0NB?oc=5",
         "priority": "normal"
     }
 ]
