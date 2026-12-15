@@ -2,13 +2,25 @@
     {
         "id": 1,
         "source": "www.wam.ae",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY3Y3UVo2UG5GTjF0aEs2OGZjeGY5cXlvOW94dVFXUk01WWp5U3BkSWU5MmpuaEtNajhWUXRZbjBsdmF4S3pDekRxRnF6U1picWRIaS1SQXFhNHg5bjZEN3BKSzRINThkYnJlTEE3TkZzQlkzcF9BNjV0QVJxcm1Vb1FLVGVnNDJZM2c?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXdhZU96YXp2MTNqVVlPVzZ6TnRVQlNvY3MyRnBjVUY4T2JNbWJ5cGYxRHc1YmZNQkVCWlZsdDY2Q1h1dVB2Nmg1ZkVxYUlwNHROR1ZJX3NKdnVTMTdYUWRoY2lzWkxqVG0waWdnNUcxMVFQRHFfbzg2QXFidE9LQVlpemFsUktBTTNNMTN1N1RRUQ?oc=5",
         "sourceIcon": "📰",
         "category": "noticias",
-        "title": "Los dirigentes de Emiratos felicitan al presidente de Burkina Faso por el Día de la Independencia - www.wam.ae",
+        "title": "Los dirigentes de Emiratos trasladan sus condolencias al presidente chino por las víctimas del terremoto en Gansu - www.wam.ae",
         "summary": "Últimas noticias desde Emiratos Árabes Unidos.",
-        "date": "2026-12-11",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY3Y3UVo2UG5GTjF0aEs2OGZjeGY5cXlvOW94dVFXUk01WWp5U3BkSWU5MmpuaEtNajhWUXRZbjBsdmF4S3pDekRxRnF6U1picWRIaS1SQXFhNHg5bjZEN3BKSzRINThkYnJlTEE3TkZzQlkzcF9BNjV0QVJxcm1Vb1FLVGVnNDJZM2c?oc=5",
+        "date": "2026-12-15",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXdhZU96YXp2MTNqVVlPVzZ6TnRVQlNvY3MyRnBjVUY4T2JNbWJ5cGYxRHc1YmZNQkVCWlZsdDY2Q1h1dVB2Nmg1ZkVxYUlwNHROR1ZJX3NKdnVTMTdYUWRoY2lzWkxqVG0waWdnNUcxMVFQRHFfbzg2QXFidE9LQVlpemFsUktBTTNNMTN1N1RRUQ?oc=5",
+        "priority": "normal"
+    },
+    {
+        "id": 2,
+        "source": "www.wam.ae",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDcxNDdrcEV2ZF9XR3NzUVpad0FLaDVlcHJIU0pGWVFwaXNpMHNpa3lkOTZfSXpTZ1ZxWElSc1A1X01pMnFmQ1hDbTVaYnRjV3Z4RW5RY0ZNVlpDU0lQQVI0Z1JVWjd0eGNtTWdyUG1qa1MtN0dTZ3B4TW05U3NLeDFkZzdIVnIxUGl1aXJ3?oc=5",
+        "sourceIcon": "📰",
+        "category": "noticias",
+        "title": "El gobernante de Sharjah ordena saldar las deudas de 170 personas por más de 60 millones de dírhams - www.wam.ae",
+        "summary": "Últimas noticias desde Emiratos Árabes Unidos.",
+        "date": "2026-12-14",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDcxNDdrcEV2ZF9XR3NzUVpad0FLaDVlcHJIU0pGWVFwaXNpMHNpa3lkOTZfSXpTZ1ZxWElSc1A1X01pMnFmQ1hDbTVaYnRjV3Z4RW5RY0ZNVlpDU0lQQVI0Z1JVWjd0eGNtTWdyUG1qa1MtN0dTZ3B4TW05U3NLeDFkZzdIVnIxUGl1aXJ3?oc=5",
         "priority": "normal"
     }
 ]
